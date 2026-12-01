@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share Your Photos</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body><main class="shell"><nav><a class="brand" href="/">✨ MemoryWall</a><a href="/display">Slideshow</a><a href="/my-photos">My Photos</a></nav>
+<section class="hero"><span class="eyebrow">A shared memory wall</span><h1>Share a moment.<br><span>Make it a memory.</span></h1>
+<p>Upload your photos and see them appear on the big screen.</p></section>
+<section class="panel"><form id="upload-form">
+<label for="visitor-name">Your name</label><input id="visitor-name" name="name" maxlength="80" placeholder="Enter your name" required>
+<label for="photos">Choose photos</label><input id="photos" name="photos" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple required>
+<p class="hint">JPG, PNG or WEBP · Up to 5 MB each · Maximum 10 photos</p>
+<label class="consent"><input id="consent" type="checkbox" required><span>I agree that these photos may be displayed publicly on the slideshow. I have permission to share them.</span></label>
+<button type="submit">Upload photos <span>↗</span></button><p id="status" role="status"></p></form></section>
+<section class="info"><div><h3>On the big screen</h3><p>New uploads join the slideshow automatically.</p></div><div><h3>Coming back?</h3><p>Use the same browser to find your previous uploads.</p></div></section>
+<footer>Share only photos you have permission to display. You can remove your uploads from My Photos.</footer></main><script src="/static/js/upload.js"></script></body></html>
