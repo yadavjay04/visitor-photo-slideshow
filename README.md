@@ -18,7 +18,7 @@ A beginner-friendly Flask web app where visitors upload photos with consent, pho
 4. `.\venv\Scripts\Activate.ps1`
 5. `python -m pip install -r requirements.txt`
 6. `python app.py`
-7. Open http://127.0.0.1:5000 (upload page), or http://127.0.0.1:5000/display (TV display).
+7. Open http://127.0.0.1:5000 (upload page).
 
 ## Pages
 - `/`: Upload
